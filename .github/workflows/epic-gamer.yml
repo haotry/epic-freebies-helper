@@ -14,7 +14,7 @@ env:
 
 jobs:
   epic-gamer:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     
     # 默认不在主仓库自身执行定时任务；Fork 后的仓库会正常运行。
